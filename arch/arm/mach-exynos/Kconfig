@@ -86,6 +86,7 @@ config TARGET_ARTIK5
 
 config TARGET_RINATO
 	bool "EXYNOS3250 Rinato (Samsung Gear 2) board"
+	select ENABLE_ARM_SOC_BOOT0_HOOK
 	select EXYNOS3250
 	select REGEX
 
